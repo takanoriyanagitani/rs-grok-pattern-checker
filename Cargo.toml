@@ -3,7 +3,16 @@ name = "rs-grok-pattern-checker"
 version = "0.1.0"
 edition = "2024"
 
+description = "Helper to check the grok syntax."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-grok-pattern-checker"
+homepage = "https://github.com/takanoriyanagitani/rs-grok-pattern-checker"
+documentation = "https://docs.rs/rs-grok-pattern-checker/latest"
+keywords = ["grok", "wasi", "pattern", "syntax", "helper"]
+
 exclude = [
+	"rs-grok-pattern-checker.wasm",
+	"opt.wasm",
 ]
 
 [lints.rust]
